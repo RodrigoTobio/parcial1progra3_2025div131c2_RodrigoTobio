@@ -1,1 +1,8 @@
-# parcial1progra3_2025div131c2_RodrigoTobio
+# Primer Parcial
+
+## Datos del Alumno
+
+**Materia:** Programación 3
+**Nombre:** Rodrigo Tobio   
+**Año:** 2025 
+**Comisión:** 131 
